@@ -100,7 +100,7 @@ function App() {
 
   return (
     <>
-      <h1 className="h1">Wellcome To my app</h1>
+      <h1 className="h2">Wellcome To my app</h1>
       {jobs.map((job, index) => (
         <Button key={index} companyName={job.companyName}  post={job.post} location={ job.location}/>
       ))}
